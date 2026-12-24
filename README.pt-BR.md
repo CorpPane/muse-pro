@@ -2,7 +2,7 @@
 
 # Muse PRO
 
-Pastas, auto-aprovar cuidadoso, uso semanal e atalhos de prompt para o [Muse AI](https://muse.ai).
+Pastas, auto-aprovar cuidadoso, uso semanal e atalhos de prompt para o [Muse AI](https://muse.ai), o agente pessoal de IA da Meta.
 Uma extensão para Chrome, **100% grátis e open source**.
 
 [Chrome Web Store](https://chromewebstore.google.com/detail/lgkojppadnnpccncebnpffhpemgbjpid) · [Read in English](README.md) · [Privacidade](PRIVACY.md) · [O que mudou](CHANGELOG.md)
@@ -63,7 +63,7 @@ Ele trabalha com [uma lista de palavras que conhece](extension/core/approval-wor
 
 Antes de apertar o botão, ele espera o cartão parar de mudar, lê de novo e julga de novo. Se vierem mais de 20 pedidos em um minuto, ele se desliga e avisa. Só dá para ligar pelo popup, nunca por algo na página.
 
-Isto é um filtro de texto, não uma garantia. Um pedido pode ser escrito de um jeito que esconde o que faz. Não deixe as mudanças do dia a dia ligadas em tarefas que não podem dar errado. Se achar um cartão que deveria ter esperado, isso é [falha de segurança](SECURITY.md) e queremos saber.
+Isto é um filtro de texto, não uma garantia. Um pedido pode ser escrito de um jeito que esconde o que faz. Quando um erro sairia caro, use "Só leitura" ou deixe desligado. Se achar um cartão que deveria ter esperado, isso é [falha de segurança](SECURITY.md) e queremos saber.
 
 ## Permissões
 
@@ -75,7 +75,9 @@ Isto é um filtro de texto, não uma garantia. Um pedido pode ser escrito de um 
 
 ## Quer mexer no código?
 
-JavaScript e CSS puros, sem dependência e sem compilação: o que está em `extension/` é o que o navegador roda. A organização e os comandos estão no [README em inglês](README.md#for-developers), e o caminho para contribuir, no [CONTRIBUTING.md](CONTRIBUTING.md). Pode abrir issue em português.
+JavaScript e CSS puros, sem dependência e sem compilação: o que está em `extension/` é o que o navegador roda. A organização e os comandos estão no [README em inglês](README.md#for-developers), e o caminho para contribuir, no [CONTRIBUTING.md](CONTRIBUTING.md). Pode escrever em português.
+
+O Muse não tem um jeito público de estender a página, então uma mudança no site pode quebrar algo aqui.
 
 ## Quem faz
 

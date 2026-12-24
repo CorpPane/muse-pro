@@ -2,7 +2,7 @@
 
 # Muse PRO
 
-Folders, careful auto-approve, weekly usage and prompt shortcuts for [Muse AI](https://muse.ai).
+Folders, careful auto-approve, weekly usage and prompt shortcuts for [Muse AI](https://muse.ai), the personal AI agent from Meta.
 A Chrome extension, **100% free and open source**.
 
 [Chrome Web Store](https://chromewebstore.google.com/detail/lgkojppadnnpccncebnpffhpemgbjpid) · [Leia em português](README.pt-BR.md) · [Privacy](PRIVACY.md) · [What changed](CHANGELOG.md)
@@ -63,7 +63,7 @@ It works with [a list of words it knows](extension/core/approval-words.js), not 
 
 Before pressing the button it waits for the card to settle, reads it again and judges it again. If more than 20 requests come within a minute, it turns itself off and tells you. It can only be turned on in the popup, never by something on the page.
 
-This is a filter on text, not a guarantee. A request can be worded in a way that hides what it does. Do not leave everyday changes on for tasks you would not want to go wrong. If you find a card that should have waited, that is a [security problem](SECURITY.md) and we want to know.
+This is a filter on text, not a guarantee. A request can be worded in a way that hides what it does. When a mistake would be costly, use "Only reading" or turn it off. If you find a card that should have waited, that is a [security problem](SECURITY.md) and we want to know.
 
 ## Permissions
 
