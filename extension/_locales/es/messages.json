@@ -1,0 +1,659 @@
+{
+  "extensionName": {
+    "message": "Muse PRO - CorpPane",
+    "description": "Name in the store. Up to 75 characters."
+  },
+  "extensionShortName": {
+    "message": "Muse PRO",
+    "description": "Up to 12 characters."
+  },
+  "extensionDescription": {
+    "message": "Carpetas, autoaprobación cuidadosa, uso semanal y atajos de prompts para Muse AI. 100% gratis y de código abierto.",
+    "description": "Summary in the store. Up to 132 characters."
+  },
+  "tagline": {
+    "message": "Gratis y de código abierto"
+  },
+  "tab_home": {
+    "message": "Inicio"
+  },
+  "tab_approvals": {
+    "message": "Aprobar"
+  },
+  "tab_shortcuts": {
+    "message": "Atajos"
+  },
+  "tab_settings": {
+    "message": "Ajustes"
+  },
+  "tab_about": {
+    "message": "Acerca de"
+  },
+  "on": {
+    "message": "Activo"
+  },
+  "off": {
+    "message": "Inactivo"
+  },
+  "close": {
+    "message": "Cerrar"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "saved": {
+    "message": "Guardado"
+  },
+  "create": {
+    "message": "Crear"
+  },
+  "undo": {
+    "message": "Deshacer"
+  },
+  "delete": {
+    "message": "Eliminar"
+  },
+  "clear": {
+    "message": "Limpiar"
+  },
+  "replace": {
+    "message": "Reemplazar"
+  },
+  "insert": {
+    "message": "Insertar"
+  },
+  "reload": {
+    "message": "Recargar"
+  },
+  "gotIt": {
+    "message": "Entendido"
+  },
+  "settings": {
+    "message": "Ajustes"
+  },
+  "openInTab": {
+    "message": "Abrir en una pestaña"
+  },
+  "newFolder": {
+    "message": "Nueva carpeta"
+  },
+  "newFolderMenu": {
+    "message": "Nueva carpeta…"
+  },
+  "newFolderTitle": {
+    "message": "Nueva carpeta"
+  },
+  "editFolder": {
+    "message": "Editar carpeta…"
+  },
+  "editFolderTitle": {
+    "message": "Editar carpeta"
+  },
+  "folderName": {
+    "message": "Nombre"
+  },
+  "folderNameHint": {
+    "message": "Clientes, Estudios, Proyecto X"
+  },
+  "nameNeeded": {
+    "message": "Ponle un nombre a la carpeta."
+  },
+  "color": {
+    "message": "Color"
+  },
+  "customColor": {
+    "message": "Otro color"
+  },
+  "rules": {
+    "message": "Agregar chats automáticamente (opcional)"
+  },
+  "rulesHint": {
+    "message": "factura, contrato"
+  },
+  "rulesHelp": {
+    "message": "Los chats con una palabra del título que empiece así entran solos. Separa con comas."
+  },
+  "noFolder": {
+    "message": "Sin carpeta"
+  },
+  "untitledFolder": {
+    "message": "Carpeta sin nombre"
+  },
+  "untitledChat": {
+    "message": "Chat sin título"
+  },
+  "moveTo": {
+    "message": "Mover a la carpeta"
+  },
+  "moveChat": {
+    "message": "Mover “$1” a una carpeta"
+  },
+  "movedToOne": {
+    "message": "Movido a $2"
+  },
+  "movedToMany": {
+    "message": "$1 chats movidos a $2"
+  },
+  "takenOutOne": {
+    "message": "Sacado de la carpeta"
+  },
+  "takenOutMany": {
+    "message": "$1 chats sacados de la carpeta"
+  },
+  "addChats": {
+    "message": "Elegir chats…"
+  },
+  "addChatsTitle": {
+    "message": "Chats en $1"
+  },
+  "addChatsHelp": {
+    "message": "Aquí aparecen solo los chats ya cargados en la barra lateral. Desplázala para cargar los más antiguos."
+  },
+  "filterChats": {
+    "message": "Filtrar chats"
+  },
+  "noChatsFound": {
+    "message": "No se encontraron chats."
+  },
+  "sortHeading": {
+    "message": "Orden"
+  },
+  "sortRecent": {
+    "message": "Más recientes primero"
+  },
+  "sortManual": {
+    "message": "Mi propio orden"
+  },
+  "moveUp": {
+    "message": "Mover arriba"
+  },
+  "moveDown": {
+    "message": "Mover abajo"
+  },
+  "deleteFolder": {
+    "message": "Eliminar carpeta"
+  },
+  "deleteFolderTitle": {
+    "message": "¿Eliminar “$1”?"
+  },
+  "deleteFolderText": {
+    "message": "Los chats de dentro vuelven a “Sin carpeta”. No se elimina ningún chat."
+  },
+  "deleteFolderEmptyText": {
+    "message": "La carpeta está vacía. No se elimina ningún chat."
+  },
+  "folderDeleted": {
+    "message": "“$1” eliminada"
+  },
+  "folderUpdated": {
+    "message": "“$1” actualizada"
+  },
+  "folderOptions": {
+    "message": "Opciones de $1"
+  },
+  "chatsOne": {
+    "message": "$1 chat"
+  },
+  "chatsMany": {
+    "message": "$1 chats"
+  },
+  "unreadOne": {
+    "message": "$1 sin leer"
+  },
+  "unreadMany": {
+    "message": "$1 sin leer"
+  },
+  "nothingUnread": {
+    "message": "Nada sin leer ahora"
+  },
+  "showAll": {
+    "message": "Mostrar todos"
+  },
+  "showAllChats": {
+    "message": "Mostrar todos los chats"
+  },
+  "showUnreadOne": {
+    "message": "Mostrar solo sin leer ($1)"
+  },
+  "showUnreadMany": {
+    "message": "Mostrar solo sin leer ($1)"
+  },
+  "showUnreadNone": {
+    "message": "Mostrar solo sin leer"
+  },
+  "collapseAll": {
+    "message": "Cerrar todas las carpetas"
+  },
+  "expandAll": {
+    "message": "Abrir todas las carpetas"
+  },
+  "exportChat": {
+    "message": "Guardar este chat (.md)"
+  },
+  "copyChat": {
+    "message": "Copiar este chat"
+  },
+  "authorYou": {
+    "message": "Tú"
+  },
+  "authorMuse": {
+    "message": "Muse"
+  },
+  "authorUnknown": {
+    "message": "Mensaje"
+  },
+  "exportedAt": {
+    "message": "Guardado el"
+  },
+  "exportedOne": {
+    "message": "1 mensaje guardado. Sube antes para incluir los más antiguos."
+  },
+  "exportedMany": {
+    "message": "$1 mensajes guardados. Sube antes para incluir los más antiguos."
+  },
+  "copiedOne": {
+    "message": "1 mensaje copiado. Sube antes para incluir los más antiguos."
+  },
+  "copiedMany": {
+    "message": "$1 mensajes copiados. Sube antes para incluir los más antiguos."
+  },
+  "nothingToExport": {
+    "message": "No se encontraron mensajes en este chat."
+  },
+  "copyFailed": {
+    "message": "El navegador no permitió copiar. Haz clic en la página e inténtalo de nuevo."
+  },
+  "usageTitle": {
+    "message": "Esta semana"
+  },
+  "usageUsed": {
+    "message": "usado"
+  },
+  "usageLabel": {
+    "message": "Uso de la semana"
+  },
+  "usagePace": {
+    "message": "A ritmo constante, estaría en $1 ahora"
+  },
+  "usageUnlimited": {
+    "message": "Este plan no tiene límite semanal."
+  },
+  "usageFull": {
+    "message": "Se alcanzó el límite. Se renueva $1."
+  },
+  "usageFullNoDate": {
+    "message": "Se alcanzó el límite."
+  },
+  "usageReset": {
+    "message": "La semana se renovó. Abre muse.ai para leer el número nuevo."
+  },
+  "usageShort": {
+    "message": "A este ritmo se acaba $1, antes de renovarse."
+  },
+  "usageOk": {
+    "message": "A este ritmo dura hasta renovarse, $1."
+  },
+  "usageResets": {
+    "message": "Se renueva $1."
+  },
+  "usageNoDate": {
+    "message": "Muse no dijo cuándo se renueva."
+  },
+  "usageEmpty": {
+    "message": "Aún no se leyó nada. Abre una vez la pantalla de uso en muse.ai y aparecerá aquí."
+  },
+  "usageAge": {
+    "message": "Leído $1"
+  },
+  "refreshUsage": {
+    "message": "Leer de nuevo"
+  },
+  "chartLabel": {
+    "message": "Uso desde la última renovación, ahora en $1"
+  },
+  "chartUsage": {
+    "message": "tu uso"
+  },
+  "chartPace": {
+    "message": "ritmo constante"
+  },
+  "approvals": {
+    "message": "Autoaprobar"
+  },
+  "approvingAll": {
+    "message": "Autoaprobar activo: lectura y cambios del día a día"
+  },
+  "approvingRead": {
+    "message": "Autoaprobar activo: solo lectura"
+  },
+  "turnOffApprovals": {
+    "message": "Desactivar la autoaprobación"
+  },
+  "approvalSettings": {
+    "message": "Ajustes de autoaprobar"
+  },
+  "approvedTodayOne": {
+    "message": "$1 aprobada hoy"
+  },
+  "approvedTodayMany": {
+    "message": "$1 aprobadas hoy"
+  },
+  "approvedTodayShort": {
+    "message": "aprobadas hoy"
+  },
+  "approvalsOff": {
+    "message": "Inactivo. Cada solicitud te espera."
+  },
+  "approvalsOn": {
+    "message": "Activo hasta que lo desactives"
+  },
+  "approvalsUntil": {
+    "message": "Activo hasta $1"
+  },
+  "what": {
+    "message": "Qué aprobar"
+  },
+  "mode_read": {
+    "message": "Solo lectura"
+  },
+  "mode_read_help": {
+    "message": "Buscar, listar y leer. Lo que envía, crea o cambia te espera."
+  },
+  "mode_all": {
+    "message": "Lectura y cambios del día a día"
+  },
+  "mode_all_help": {
+    "message": "También envía mensajes, crea, edita y organiza. Mejor cuando puedes ir mirando."
+  },
+  "promise": {
+    "message": "En ambas opciones, eliminar, dar acceso, pagos, contraseñas, cambios de cuenta y solicitudes que no reconoce quedan para ti. Decide por el texto de la solicitud, así que algo puede escaparse."
+  },
+  "limits": {
+    "message": "Límites"
+  },
+  "length": {
+    "message": "Durante cuánto tiempo"
+  },
+  "length_always": {
+    "message": "Hasta que lo desactive"
+  },
+  "length_hour": {
+    "message": "1 hora"
+  },
+  "length_hours": {
+    "message": "4 horas"
+  },
+  "length_day": {
+    "message": "Hasta el final de hoy"
+  },
+  "never": {
+    "message": "Nunca aprobar si menciona"
+  },
+  "neverHint": {
+    "message": "jefe, producción"
+  },
+  "neverHelp": {
+    "message": "Nombres o palabras, separados por comas. Vale en ambas opciones."
+  },
+  "more": {
+    "message": "Más"
+  },
+  "queue": {
+    "message": "Abrir solicitudes pendientes"
+  },
+  "queueHelp": {
+    "message": "Abre, de una en una, las que Muse deja contraídas en la lista de pendientes."
+  },
+  "always": {
+    "message": "Elegir “Permitir siempre” en lectura"
+  },
+  "alwaysHelp": {
+    "message": "Muse deja de preguntar por esa acción, incluso sin la extensión. Para deshacerlo, usa los ajustes de Muse."
+  },
+  "approvedSound": {
+    "message": "Sonido en cada aprobación"
+  },
+  "activity": {
+    "message": "Actividad"
+  },
+  "activityEmpty": {
+    "message": "Nada todavía. Lo aprobado y lo que quede para ti aparece aquí, solo en este equipo."
+  },
+  "untitledCard": {
+    "message": "Solicitud sin título"
+  },
+  "entryApproved": {
+    "message": "Aprobado"
+  },
+  "entryAlways": {
+    "message": "Aprobado con “Permitir siempre”"
+  },
+  "approvedToast": {
+    "message": "Aprobado: $1"
+  },
+  "held_money": {
+    "message": "Queda para ti: trata de dinero (“$1”)"
+  },
+  "held_danger": {
+    "message": "Queda para ti: solicitud delicada (“$1”)"
+  },
+  "held_strange": {
+    "message": "Queda para ti: tiene una palabra que no conozco (“$1”)"
+  },
+  "held_unknown": {
+    "message": "Queda para ti: solicitud no reconocida"
+  },
+  "held_acts": {
+    "message": "Queda para ti: no es solo lectura (“$1”)"
+  },
+  "held_word": {
+    "message": "Queda para ti: tiene tu palabra “$1”"
+  },
+  "pausedForSafety": {
+    "message": "Se desactivó la autoaprobación: demasiadas solicitudes en un minuto. Mira qué está haciendo Muse."
+  },
+  "isOff": {
+    "message": "Muse PRO está inactivo. La barra lateral está tal como la hizo Muse."
+  },
+  "pageNotOpen": {
+    "message": "Abre muse.ai para empezar."
+  },
+  "pageNeedsReload": {
+    "message": "Recarga la pestaña de muse.ai para empezar."
+  },
+  "openMuse": {
+    "message": "Abrir Muse"
+  },
+  "foldersOne": {
+    "message": "carpeta"
+  },
+  "foldersMany": {
+    "message": "carpetas"
+  },
+  "filedOne": {
+    "message": "chat en ellas"
+  },
+  "filedMany": {
+    "message": "chats en ellas"
+  },
+  "newsTitle": {
+    "message": "Versión 3: gratis y de código abierto"
+  },
+  "newsText": {
+    "message": "La extensión se reescribió y su código es público. Tus carpetas y atajos son los mismos. Cambiaron dos cosas en la autoaprobación:"
+  },
+  "newsRead": {
+    "message": "“Solo lectura” ahora aprueba únicamente lo que reconoce como lectura."
+  },
+  "newsAlways": {
+    "message": "“Permitir siempre” empieza inactivo, porque le da a Muse un permiso permanente."
+  },
+  "allChanges": {
+    "message": "Qué cambió"
+  },
+  "shortcuts": {
+    "message": "Atajos"
+  },
+  "shortcutsIntro": {
+    "message": "Escribe / y el nombre en el cuadro de mensaje de Muse, o pulsa las teclas."
+  },
+  "newShortcut": {
+    "message": "Nuevo atajo"
+  },
+  "editShortcut": {
+    "message": "Editar atajo"
+  },
+  "shortcutName": {
+    "message": "Nombre"
+  },
+  "shortcutNameHint": {
+    "message": "informe"
+  },
+  "shortcutKeys": {
+    "message": "Teclas (opcional)"
+  },
+  "shortcutKeysHint": {
+    "message": "Pulsa, como Alt+1"
+  },
+  "shortcutText": {
+    "message": "Texto"
+  },
+  "shortcutTextHint": {
+    "message": "Resume la semana para {{cliente}}, con foco en {{tema}}."
+  },
+  "shortcutBlanks": {
+    "message": "Cualquier {{palabra}} se pregunta antes de insertar. Estas se rellenan solas: {{date}}, {{time}}, {{weekday}}, {{chat}}, {{folder}}. {{cursor}} marca dónde queda el cursor."
+  },
+  "shortcutNeedsName": {
+    "message": "Ponle un nombre."
+  },
+  "shortcutNeedsText": {
+    "message": "Escribe el texto."
+  },
+  "shortcutNameTaken": {
+    "message": "$1 ya existe."
+  },
+  "shortcutKeysTaken": {
+    "message": "$1 ya lo usa $2."
+  },
+  "shortcutDeleted": {
+    "message": "$1 eliminado"
+  },
+  "editNamed": {
+    "message": "Editar $1"
+  },
+  "deleteNamed": {
+    "message": "Eliminar $1"
+  },
+  "sidebar": {
+    "message": "Barra lateral"
+  },
+  "viewTimes": {
+    "message": "Hora en todos los chats"
+  },
+  "viewTint": {
+    "message": "Color de fondo en cada carpeta"
+  },
+  "viewChannels": {
+    "message": "Canales al final de la lista"
+  },
+  "sounds": {
+    "message": "Sonidos"
+  },
+  "soundDone": {
+    "message": "Cuando una respuesta está lista"
+  },
+  "soundWaiting": {
+    "message": "Cuando Muse necesita una decisión"
+  },
+  "soundWaitingHelp": {
+    "message": "Una solicitud espera que la permitas o la rechaces."
+  },
+  "soundScope": {
+    "message": "Sonar"
+  },
+  "scope_away": {
+    "message": "Cuando no estoy"
+  },
+  "scope_always": {
+    "message": "Siempre"
+  },
+  "volume": {
+    "message": "Volumen"
+  },
+  "backup": {
+    "message": "Copia de seguridad"
+  },
+  "backupHelp": {
+    "message": "Carpetas, atajos y preferencias en un archivo en tu equipo. Las copias de la versión 2 también sirven."
+  },
+  "exportBackup": {
+    "message": "Exportar"
+  },
+  "importBackup": {
+    "message": "Importar"
+  },
+  "undoImport": {
+    "message": "Deshacer importación"
+  },
+  "importUndone": {
+    "message": "Importación deshecha"
+  },
+  "backupSaved": {
+    "message": "Copia guardada"
+  },
+  "backupInvalid": {
+    "message": "Este archivo no es una copia de Muse PRO."
+  },
+  "backupConfirm": {
+    "message": "El archivo tiene $1 carpetas y $2 atajos. ¿Reemplazar lo que tienes ahora? La autoaprobación queda como está."
+  },
+  "backupApplied": {
+    "message": "Copia aplicada"
+  },
+  "share": {
+    "message": "Mostrar los nombres de carpetas a CorpPane Chrome"
+  },
+  "shareHelp": {
+    "message": "Solo importa si también usas esa extensión. El nombre se escribe en la fila de cada chat, dentro de la página."
+  },
+  "freeTitle": {
+    "message": "100% gratis y de código abierto"
+  },
+  "freeText": {
+    "message": "Licencia MIT. Sin cuenta, sin anuncios, sin plan de pago y sin rastreo. Tus datos se quedan en tu navegador."
+  },
+  "seeSource": {
+    "message": "Ver el código en GitHub"
+  },
+  "help": {
+    "message": "Ayuda"
+  },
+  "reportProblem": {
+    "message": "Informar de un problema"
+  },
+  "privacy": {
+    "message": "Privacidad"
+  },
+  "rate": {
+    "message": "Valorar en Chrome Web Store"
+  },
+  "copyDiagnostics": {
+    "message": "Copiar diagnóstico"
+  },
+  "diagnosticsHelp": {
+    "message": "Versiones, idioma, errores, recuentos y respuestas de sí o no sobre lo encontrado en la página. Sin títulos, mensajes ni datos de la cuenta."
+  },
+  "diagnosticsCopied": {
+    "message": "Copiado. Pégalo en el informe."
+  },
+  "corppaneText": {
+    "message": "Muse PRO lo hace el equipo de CorpPane. CorpPane es un espacio de trabajo para agentes de IA que corre en tu servidor. Su código fuente es público y el uso personal e interno es gratis."
+  },
+  "legal": {
+    "message": "Proyecto independiente, sin afiliación, patrocinio ni respaldo de Meta. Muse es marca de su titular."
+  }
+}

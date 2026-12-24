@@ -1,0 +1,22 @@
+name: Something is wrong / Algo deu errado
+description: Something stopped working or behaves in a strange way
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / O que aconteceu?
+      description: What you did, what you expected and what happened instead. English, Portuguese or Spanish.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics / Diagnóstico
+      description: In the popup, About → Copy diagnostics, with muse.ai open. It has no titles, messages or account data.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        Before sending a picture, cover the titles and messages of your chats.
+        If a card about money, passwords or the account was approved by itself, do not post it here: see [SECURITY.md](https://github.com/CorpPane/muse-pro/blob/main/SECURITY.md).

@@ -1,0 +1,35 @@
+{
+  "name": "muse-pro",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Folders, careful auto-approve, weekly usage and prompt shortcuts for Muse AI. Chrome extension, 100% free and open source.",
+  "license": "MIT",
+  "author": "Nerd Software House LTDA",
+  "homepage": "https://github.com/CorpPane/muse-pro",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CorpPane/muse-pro.git"
+  },
+  "bugs": "https://github.com/CorpPane/muse-pro/issues",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node --test \"tests/unit/*.test.mjs\"",
+    "test:browser": "node --test --test-concurrency=4 \"tests/e2e/*.test.mjs\"",
+    "icons": "node scripts/icons.mjs",
+    "images": "node scripts/images.mjs",
+    "zip": "node scripts/zip.mjs"
+  },
+  "devDependencies": {
+    "@expo-google-fonts/inter": "^0.4.3",
+    "@lexical/history": "^0.54.0",
+    "@lexical/plain-text": "^0.54.0",
+    "lexical": "^0.54.0",
+    "playwright": "1.64.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

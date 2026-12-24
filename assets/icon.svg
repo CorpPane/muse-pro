@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Muse PRO">
+  <!-- Three folders in a stack, one color each. Drawn for this project. -->
+  <rect width="128" height="128" rx="29" fill="#1d1b18"/>
+  <g stroke="#1d1b18" stroke-width="5" stroke-linejoin="round">
+    <path d="M45 33a9 9 0 0 1 9-9h45a9 9 0 0 1 9 9v40H45z" fill="#8f7cf5"/>
+    <path d="M32 47a9 9 0 0 1 9-9h49a9 9 0 0 1 9 9v40H32z" fill="#2fb8a6"/>
+    <path d="M17 61a9 9 0 0 1 9-9h18.500a9 9 0 0 1 7 3.300l5.200 6.300h26.300a9 9 0 0 1 9 9v25.400a9 9 0 0 1-9 9H26a9 9 0 0 1-9-9z" fill="#f59e0b"/>
+  </g>
+</svg>

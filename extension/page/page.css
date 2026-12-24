@@ -1,0 +1,845 @@
+/*
+ * Muse PRO: styles inside muse.ai.
+ *
+ * Rules for the page's own elements are few, start from data-mp-* attributes
+ * that only we set, and disappear with them.
+ */
+
+/* Neutral grays here, so that our boxes do not stand out from the site. */
+:root {
+  --mp-text: #18181b;
+  --mp-text-2: #52525b;
+  --mp-text-3: #6b6b74;
+  --mp-line: rgb(24 24 27 / 0.12);
+  --mp-line-strong: rgb(24 24 27 / 0.24);
+  --mp-hover: rgb(24 24 27 / 0.06);
+  --mp-pressed: rgb(24 24 27 / 0.1);
+  --mp-shadow: 0 1px 2px rgb(24 24 27 / 0.08), 0 12px 32px rgb(24 24 27 / 0.18);
+}
+
+:root[data-mp-theme="dark"] {
+  --mp-surface: #1a1a1c;
+  --mp-raised: #242427;
+  --mp-sunken: #131315;
+  --mp-text: #f4f4f5;
+  --mp-text-2: #b9b9c0;
+  --mp-text-3: #96969f;
+  --mp-line: rgb(255 255 255 / 0.12);
+  --mp-line-strong: rgb(255 255 255 / 0.26);
+  --mp-hover: rgb(255 255 255 / 0.08);
+  --mp-pressed: rgb(255 255 255 / 0.14);
+  --mp-shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 16px 40px rgb(0 0 0 / 0.55);
+}
+
+/* ------------------------------------------- the page's list as a grid */
+
+[data-mp-list] {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-template-rows: none !important;
+  grid-auto-rows: auto !important;
+  align-content: start !important;
+  /* Tab follows what is seen, not the order in the document. */
+  reading-flow: grid-rows;
+}
+
+[data-mp-list] > *,
+[data-mp-flat] > * {
+  grid-column: 1;
+  min-width: 0;
+}
+
+[data-mp-flat] {
+  display: contents !important;
+}
+
+[data-mp-off] {
+  display: none !important;
+}
+
+[data-mp-in] {
+  position: relative;
+  z-index: 1;
+  margin-inline-start: 12px !important;
+  margin-inline-end: 3px !important;
+}
+
+[data-mp-last] {
+  order: 99 !important;
+}
+
+[data-mp-source] {
+  opacity: 0.45;
+}
+
+/* The time of the last message, on every chat. Muse shows it only on some. */
+html[data-mp-times] [data-testid="hatch-thread-row"] > span.text-caption-1 {
+  display: inline !important;
+  flex: none;
+  color: var(--mp-text-3);
+  font-size: 11px;
+}
+
+html[data-mp-times] [data-testid="hatch-thread-row"]:is(:hover, :focus-within) > span.text-caption-1 {
+  display: none !important;
+}
+
+/* ------------------------------------------------------------ toolbar */
+
+.mp-bar {
+  /* The site hides its own buttons here until the pointer arrives. */
+  visibility: visible;
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 1px;
+  margin-inline-start: auto;
+}
+
+.mp-bar[data-mp-inline] {
+  margin: 2px 4px 6px;
+}
+
+.mp-bar .mp-icon-button {
+  position: relative;
+}
+
+.mp-bar-guard {
+  color: var(--mp-accent-text);
+}
+
+.mp-bar-unread[aria-pressed="true"] {
+  background: var(--mp-accent-soft);
+  color: var(--mp-accent-text);
+}
+
+.mp-bar-dot {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  display: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--mp-accent);
+}
+
+.mp-bar-unread[data-mp-some] .mp-bar-dot {
+  display: block;
+}
+
+.mp-bar-more .mp-ring {
+  position: absolute;
+  inset: 3px;
+}
+
+/* ------------------------------------------------------------ folders */
+
+.mp-folder {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  height: 34px;
+  margin-top: 4px;
+  border-radius: 10px;
+  color: var(--mp-text);
+  font-family: inherit;
+}
+
+.mp-folder[data-mp-over] {
+  background: color-mix(in srgb, var(--mp-c) 24%, transparent);
+}
+
+.mp-folder-toggle,
+.mp-loose {
+  all: unset;
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 6px;
+  box-sizing: border-box;
+  min-width: 0;
+  height: 100%;
+  padding-inline: 6px 9px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  font-weight: 560;
+  /* Whole pixels keep the text level with the icon. */
+  line-height: 20px;
+  cursor: pointer;
+}
+
+.mp-folder-toggle:focus-visible,
+.mp-loose:focus-visible {
+  outline: 2px solid var(--mp-focus);
+  outline-offset: -2px;
+}
+
+.mp-folder-toggle > svg,
+.mp-loose > svg {
+  flex: none;
+  color: var(--mp-text-3);
+  transition: transform 140ms ease;
+}
+
+:is(.mp-folder-toggle, .mp-loose)[aria-expanded="false"] > svg {
+  transform: rotate(-90deg);
+}
+
+.mp-folder-icon {
+  display: inline-flex;
+  flex: none;
+  color: var(--mp-c);
+}
+
+.mp-folder-icon path {
+  fill: color-mix(in srgb, var(--mp-c) 38%, transparent);
+}
+
+.mp-folder-name {
+  flex: 0 1 auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mp-count {
+  margin-inline-start: auto;
+  padding-inline-start: 4px;
+  color: var(--mp-text-3);
+  font-size: 11.5px;
+  font-weight: 450;
+  font-variant-numeric: tabular-nums;
+}
+
+.mp-badge {
+  flex: none;
+  min-width: 17px;
+  box-sizing: border-box;
+  padding: 0 5px;
+  border-radius: 99px;
+  background: var(--mp-accent);
+  color: var(--mp-on-accent);
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 17px;
+  text-align: center;
+}
+
+.mp-badge:empty {
+  display: none;
+}
+
+/* The options button takes the place of the count while it is needed. */
+.mp-folder .mp-folder-more {
+  position: absolute;
+  inset-inline-end: 4px;
+  opacity: 0;
+}
+
+.mp-folder:is(:hover, :has(:focus-visible), :has([data-mp-open])) .mp-folder-more {
+  opacity: 1;
+}
+
+.mp-folder:is(:hover, :has(:focus-visible), :has([data-mp-open])) .mp-count {
+  visibility: hidden;
+}
+
+@media (hover: none) {
+  .mp-folder .mp-folder-more {
+    opacity: 1;
+  }
+
+  .mp-folder .mp-count {
+    margin-inline-end: 24px;
+    visibility: visible !important;
+  }
+}
+
+.mp-folder[data-mp-active] .mp-folder-name {
+  text-decoration: underline;
+  text-decoration-color: var(--mp-c);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+/* Sits behind the header and its rows, so the color has no gaps. */
+.mp-back {
+  position: relative;
+  z-index: 0;
+  margin-top: 4px;
+  border-radius: 10px;
+  pointer-events: none;
+}
+
+.mp-back::before {
+  content: "";
+  position: absolute;
+  inset: 34px auto 6px 5px;
+  width: 2px;
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--mp-c) 55%, transparent);
+}
+
+html[data-mp-tint] .mp-back {
+  background: color-mix(in srgb, var(--mp-c) 11%, transparent);
+}
+
+.mp-back[data-mp-over] {
+  box-shadow: 0 0 0 1.5px var(--mp-c);
+}
+
+.mp-loose {
+  position: relative;
+  height: 30px;
+  margin-top: 6px;
+  color: var(--mp-text-2);
+  font-size: 12.5px;
+}
+
+.mp-loose[data-mp-over] {
+  background: var(--mp-pressed);
+}
+
+.mp-folder:hover,
+.mp-loose:hover {
+  background: var(--mp-hover);
+}
+
+.mp-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 12px;
+  color: var(--mp-text-2);
+  font-size: 13px;
+  text-align: center;
+}
+
+.mp-empty button {
+  all: unset;
+  color: var(--mp-accent-text);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.mp-empty button:focus-visible {
+  outline: 2px solid var(--mp-focus);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+.mp-drop-line {
+  z-index: 3;
+  align-self: start;
+  height: 3px;
+  margin: -1px 6px 0;
+  border-radius: 3px;
+  background: var(--mp-c, var(--mp-accent));
+  pointer-events: none;
+}
+
+.mp-drop-line[data-mp-end] {
+  align-self: end;
+  margin: 0 6px -2px;
+}
+
+/* The folder button inside each chat row. */
+.mp-move {
+  all: unset;
+  display: none;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  color: var(--mp-text-2);
+  cursor: pointer;
+}
+
+[data-testid="hatch-thread-row"]:is(:hover, :focus-within) .mp-move,
+.mp-move[data-mp-open] {
+  display: inline-flex;
+}
+
+.mp-move:hover,
+.mp-move[data-mp-open] {
+  background: var(--mp-pressed);
+  color: var(--mp-text);
+}
+
+.mp-move:focus-visible {
+  outline: 2px solid var(--mp-focus);
+  outline-offset: -1px;
+}
+
+[data-mp-dragging] .mp-move {
+  display: none !important;
+}
+
+/* -------------------------------------------------------------- menus */
+
+.mp-pop {
+  position: fixed;
+  inset: auto;
+  box-sizing: border-box;
+  width: max-content;
+  min-width: 210px;
+  max-width: min(320px, calc(100vw - 16px));
+  max-height: min(480px, calc(100vh - 16px));
+  margin: 0;
+  padding: 5px;
+  overflow: auto;
+  border: 1px solid var(--mp-line);
+  border-radius: 12px;
+  background: var(--mp-raised);
+  box-shadow: var(--mp-shadow);
+  color: var(--mp-text);
+  font: 400 13px/1.4 var(--mp-font);
+}
+
+.mp-menu-item {
+  all: unset;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 32px;
+  padding: 5px 9px;
+  border-radius: 8px;
+  color: var(--mp-text);
+  font: 400 13px/1.4 var(--mp-font);
+  cursor: pointer;
+}
+
+.mp-menu-item > svg {
+  flex: none;
+  color: var(--mp-text-2);
+}
+
+.mp-menu-item:is(:hover, :focus-visible, [aria-selected="true"]) {
+  background: var(--mp-hover);
+}
+
+.mp-menu-item:focus-visible {
+  outline: 2px solid var(--mp-focus);
+  outline-offset: -2px;
+}
+
+.mp-menu-item:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.mp-menu-item.mp-danger,
+.mp-menu-item.mp-danger > svg {
+  color: var(--mp-danger);
+}
+
+.mp-menu-text {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mp-menu-hint {
+  color: var(--mp-text-3);
+  font-size: 12px;
+}
+
+.mp-menu-heading {
+  padding: 6px 9px 4px;
+  color: var(--mp-text-2);
+  font-size: 12px;
+}
+
+.mp-menu-line {
+  height: 1px;
+  margin: 5px 4px;
+  background: var(--mp-line);
+}
+
+.mp-dot {
+  flex: none;
+  width: 11px;
+  height: 11px;
+  margin: 2px;
+  border-radius: 4px;
+  background: var(--mp-c);
+}
+
+.mp-snippets {
+  width: 340px;
+}
+
+.mp-snippet-name {
+  flex: none;
+  max-width: 45%;
+  overflow: hidden;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mp-snippet-text {
+  flex: 1;
+  overflow: hidden;
+  color: var(--mp-text-2);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mp-snippets kbd {
+  flex: none;
+  padding: 1px 5px;
+  border: 1px solid var(--mp-line);
+  border-radius: 5px;
+  color: var(--mp-text-2);
+  font: 500 11px/1.4 var(--mp-font);
+}
+
+/* ------------------------------------------------------------ dialogs */
+
+.mp-dialog {
+  box-sizing: border-box;
+  width: min(420px, calc(100vw - 32px));
+  max-height: min(680px, calc(100vh - 32px));
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--mp-line);
+  border-radius: 16px;
+  background: var(--mp-raised);
+  box-shadow: var(--mp-shadow);
+  color: var(--mp-text);
+  font: 400 14px/1.45 var(--mp-font);
+}
+
+.mp-dialog::backdrop {
+  background: rgb(0 0 0 / 0.42);
+}
+
+.mp-dialog.mp-wide {
+  width: min(520px, calc(100vw - 32px));
+}
+
+.mp-dialog form {
+  display: flex;
+  flex-direction: column;
+  max-height: inherit;
+  margin: 0;
+}
+
+.mp-dialog header,
+.mp-dialog footer {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 16px 10px 20px;
+}
+
+.mp-dialog header h2 {
+  flex: 1;
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: inherit;
+  font: 650 16px/1.35 var(--mp-font);
+}
+
+.mp-dialog footer {
+  justify-content: flex-end;
+  padding: 12px 16px 16px;
+}
+
+.mp-dialog-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 0;
+  padding: 4px 20px 8px;
+  overflow: auto;
+}
+
+.mp-dialog small {
+  color: var(--mp-text-2);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.mp-text {
+  margin: 0;
+  color: var(--mp-text-2);
+}
+
+.mp-error {
+  margin: 0;
+  color: var(--mp-danger);
+  font-size: 13px;
+}
+
+.mp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mp-field > span {
+  color: var(--mp-text);
+  font-size: 13px;
+  font-weight: 560;
+}
+
+.mp-dialog :is(input[type="text"], input[type="search"]) {
+  all: unset;
+  box-sizing: border-box;
+  width: 100%;
+  height: 38px;
+  padding: 0 12px;
+  border: 1px solid var(--mp-line-strong);
+  border-radius: 9px;
+  background: var(--mp-surface);
+  color: var(--mp-text);
+  font: 400 14px/1.4 var(--mp-font);
+}
+
+.mp-dialog :is(input[type="text"], input[type="search"])::placeholder {
+  color: var(--mp-text-3);
+}
+
+.mp-dialog :is(input[type="text"], input[type="search"]):focus {
+  border-color: var(--mp-focus);
+  box-shadow: 0 0 0 1px var(--mp-focus);
+}
+
+.mp-button {
+  all: unset;
+  box-sizing: border-box;
+  height: 36px;
+  padding: 0 15px;
+  border-radius: 9px;
+  font: 600 13.5px/36px var(--mp-font);
+  text-align: center;
+  cursor: pointer;
+}
+
+.mp-button:focus-visible {
+  outline: 2px solid var(--mp-focus);
+  outline-offset: 2px;
+}
+
+.mp-primary {
+  background: var(--mp-accent);
+  color: var(--mp-on-accent);
+}
+
+.mp-primary:hover {
+  background: var(--mp-accent-hover);
+}
+
+.mp-quiet {
+  color: var(--mp-text-2);
+}
+
+.mp-quiet:hover {
+  background: var(--mp-hover);
+  color: var(--mp-text);
+}
+
+.mp-danger-fill {
+  background: #b91c1c;
+  color: #ffffff;
+}
+
+.mp-danger-fill:hover {
+  background: #991b1b;
+}
+
+.mp-start {
+  margin-inline-end: auto;
+}
+
+.mp-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 5px;
+}
+
+.mp-swatch {
+  position: relative;
+  box-sizing: border-box;
+  width: 24px;
+  height: 24px;
+  border-radius: 8px;
+  background: var(--mp-c);
+  cursor: pointer;
+}
+
+.mp-swatch input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.mp-swatch:has(input[type="radio"]:checked) {
+  box-shadow: 0 0 0 1.5px var(--mp-raised), 0 0 0 3.5px var(--mp-c);
+}
+
+.mp-swatch:has(input:focus-visible) {
+  outline: 2px solid var(--mp-focus);
+  outline-offset: 5px;
+}
+
+.mp-swatch-custom {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed var(--mp-line-strong);
+  color: var(--mp-text-2);
+}
+
+.mp-checks {
+  display: flex;
+  flex-direction: column;
+  min-height: 160px;
+  max-height: 320px;
+  margin-inline: -8px;
+  overflow: auto;
+}
+
+.mp-check {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 10px;
+  min-height: 34px;
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  cursor: pointer;
+}
+
+.mp-check[hidden] {
+  display: none;
+}
+
+.mp-check:hover {
+  background: var(--mp-hover);
+}
+
+.mp-check input {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  appearance: auto;
+  accent-color: var(--mp-accent);
+}
+
+.mp-check-title {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mp-tag {
+  flex: none;
+  max-width: 40%;
+  padding: 1px 8px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--mp-c) 20%, transparent);
+  color: var(--mp-text);
+  font-size: 11.5px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ------------------------------------------------------------ notices */
+
+.mp-toast {
+  position: fixed;
+  inset: auto auto 24px 50%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(460px, calc(100vw - 32px));
+  margin: 0;
+  padding: 10px 16px;
+  border: 1px solid var(--mp-line);
+  border-radius: 11px;
+  background: var(--mp-raised);
+  box-shadow: var(--mp-shadow);
+  color: var(--mp-text);
+  font: 400 13.5px/1.45 var(--mp-font);
+  overflow-wrap: anywhere;
+  transform: translateX(-50%);
+}
+
+.mp-toast.mp-warn {
+  border-color: var(--mp-warn);
+}
+
+.mp-toast button {
+  all: unset;
+  flex: none;
+  color: var(--mp-accent-text);
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.mp-toast button:focus-visible {
+  outline: 2px solid var(--mp-focus);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .mp-pop:popover-open,
+  .mp-toast,
+  .mp-dialog[open] {
+    animation: mp-in 130ms ease-out;
+  }
+
+  @keyframes mp-in {
+    from { opacity: 0; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mp-folder-toggle > svg,
+  .mp-loose > svg {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .mp-back,
+  .mp-pop,
+  .mp-dialog,
+  .mp-toast {
+    border: 1px solid CanvasText;
+  }
+
+  .mp-dot,
+  .mp-swatch,
+  .mp-meter-fill,
+  .mp-drop-line {
+    forced-color-adjust: none;
+  }
+}

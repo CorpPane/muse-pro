@@ -1,0 +1,10 @@
+name: Idea / Ideia
+description: Something Muse PRO could do
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need to do? / O que você precisa fazer?
+      description: Tell us the situation first, and then how you imagine it working. English, Portuguese or Spanish.
+    validations:
+      required: true

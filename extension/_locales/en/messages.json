@@ -1,0 +1,659 @@
+{
+  "extensionName": {
+    "message": "Muse PRO - CorpPane",
+    "description": "Name in the store. Up to 75 characters."
+  },
+  "extensionShortName": {
+    "message": "Muse PRO",
+    "description": "Up to 12 characters."
+  },
+  "extensionDescription": {
+    "message": "Folders, careful auto-approve, weekly usage and prompt shortcuts for Muse AI. 100% free and open source.",
+    "description": "Summary in the store. Up to 132 characters."
+  },
+  "tagline": {
+    "message": "Free and open source"
+  },
+  "tab_home": {
+    "message": "Home"
+  },
+  "tab_approvals": {
+    "message": "Approve"
+  },
+  "tab_shortcuts": {
+    "message": "Shortcuts"
+  },
+  "tab_settings": {
+    "message": "Settings"
+  },
+  "tab_about": {
+    "message": "About"
+  },
+  "on": {
+    "message": "On"
+  },
+  "off": {
+    "message": "Off"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "create": {
+    "message": "Create"
+  },
+  "undo": {
+    "message": "Undo"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "clear": {
+    "message": "Clear"
+  },
+  "replace": {
+    "message": "Replace"
+  },
+  "insert": {
+    "message": "Insert"
+  },
+  "reload": {
+    "message": "Reload"
+  },
+  "gotIt": {
+    "message": "Got it"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "openInTab": {
+    "message": "Open in a tab"
+  },
+  "newFolder": {
+    "message": "New folder"
+  },
+  "newFolderMenu": {
+    "message": "New folder…"
+  },
+  "newFolderTitle": {
+    "message": "New folder"
+  },
+  "editFolder": {
+    "message": "Edit folder…"
+  },
+  "editFolderTitle": {
+    "message": "Edit folder"
+  },
+  "folderName": {
+    "message": "Name"
+  },
+  "folderNameHint": {
+    "message": "Clients, Study, Side project"
+  },
+  "nameNeeded": {
+    "message": "Give the folder a name."
+  },
+  "color": {
+    "message": "Color"
+  },
+  "customColor": {
+    "message": "Another color"
+  },
+  "rules": {
+    "message": "Add chats automatically (optional)"
+  },
+  "rulesHint": {
+    "message": "invoice, contract"
+  },
+  "rulesHelp": {
+    "message": "Chats with a word starting with any of these in the title go in on their own. Separate with commas."
+  },
+  "noFolder": {
+    "message": "No folder"
+  },
+  "untitledFolder": {
+    "message": "Untitled folder"
+  },
+  "untitledChat": {
+    "message": "Untitled chat"
+  },
+  "moveTo": {
+    "message": "Move to folder"
+  },
+  "moveChat": {
+    "message": "Move “$1” to a folder"
+  },
+  "movedToOne": {
+    "message": "Moved to $2"
+  },
+  "movedToMany": {
+    "message": "$1 chats moved to $2"
+  },
+  "takenOutOne": {
+    "message": "Taken out of the folder"
+  },
+  "takenOutMany": {
+    "message": "$1 chats taken out of the folder"
+  },
+  "addChats": {
+    "message": "Choose chats…"
+  },
+  "addChatsTitle": {
+    "message": "Chats in $1"
+  },
+  "addChatsHelp": {
+    "message": "Only chats already loaded in the sidebar show up here. Scroll the sidebar to load older ones."
+  },
+  "filterChats": {
+    "message": "Filter chats"
+  },
+  "noChatsFound": {
+    "message": "No chats found."
+  },
+  "sortHeading": {
+    "message": "Order"
+  },
+  "sortRecent": {
+    "message": "Most recent first"
+  },
+  "sortManual": {
+    "message": "My own order"
+  },
+  "moveUp": {
+    "message": "Move up"
+  },
+  "moveDown": {
+    "message": "Move down"
+  },
+  "deleteFolder": {
+    "message": "Delete folder"
+  },
+  "deleteFolderTitle": {
+    "message": "Delete “$1”?"
+  },
+  "deleteFolderText": {
+    "message": "The chats inside go back to “No folder”. No chat is deleted."
+  },
+  "deleteFolderEmptyText": {
+    "message": "The folder is empty. No chat is deleted."
+  },
+  "folderDeleted": {
+    "message": "“$1” deleted"
+  },
+  "folderUpdated": {
+    "message": "“$1” updated"
+  },
+  "folderOptions": {
+    "message": "Options for $1"
+  },
+  "chatsOne": {
+    "message": "$1 chat"
+  },
+  "chatsMany": {
+    "message": "$1 chats"
+  },
+  "unreadOne": {
+    "message": "$1 unread"
+  },
+  "unreadMany": {
+    "message": "$1 unread"
+  },
+  "nothingUnread": {
+    "message": "Nothing unread right now"
+  },
+  "showAll": {
+    "message": "Show all"
+  },
+  "showAllChats": {
+    "message": "Show all chats"
+  },
+  "showUnreadOne": {
+    "message": "Show only unread ($1)"
+  },
+  "showUnreadMany": {
+    "message": "Show only unread ($1)"
+  },
+  "showUnreadNone": {
+    "message": "Show only unread"
+  },
+  "collapseAll": {
+    "message": "Close all folders"
+  },
+  "expandAll": {
+    "message": "Open all folders"
+  },
+  "exportChat": {
+    "message": "Save this chat (.md)"
+  },
+  "copyChat": {
+    "message": "Copy this chat"
+  },
+  "authorYou": {
+    "message": "You"
+  },
+  "authorMuse": {
+    "message": "Muse"
+  },
+  "authorUnknown": {
+    "message": "Message"
+  },
+  "exportedAt": {
+    "message": "Saved on"
+  },
+  "exportedOne": {
+    "message": "1 message saved. Scroll up first to include older ones."
+  },
+  "exportedMany": {
+    "message": "$1 messages saved. Scroll up first to include older ones."
+  },
+  "copiedOne": {
+    "message": "1 message copied. Scroll up first to include older ones."
+  },
+  "copiedMany": {
+    "message": "$1 messages copied. Scroll up first to include older ones."
+  },
+  "nothingToExport": {
+    "message": "No messages found in this chat."
+  },
+  "copyFailed": {
+    "message": "The browser did not allow copying. Click on the page and try again."
+  },
+  "usageTitle": {
+    "message": "This week"
+  },
+  "usageUsed": {
+    "message": "used"
+  },
+  "usageLabel": {
+    "message": "Weekly usage"
+  },
+  "usagePace": {
+    "message": "An even pace would be at $1 now"
+  },
+  "usageUnlimited": {
+    "message": "No weekly limit on this plan."
+  },
+  "usageFull": {
+    "message": "The limit was reached. It resets $1."
+  },
+  "usageFullNoDate": {
+    "message": "The limit was reached."
+  },
+  "usageReset": {
+    "message": "The week has reset. Open muse.ai to read the new number."
+  },
+  "usageShort": {
+    "message": "At this pace it runs out $1, before the reset."
+  },
+  "usageOk": {
+    "message": "At this pace it lasts until the reset, $1."
+  },
+  "usageResets": {
+    "message": "Resets $1."
+  },
+  "usageNoDate": {
+    "message": "Muse did not say when it resets."
+  },
+  "usageEmpty": {
+    "message": "Nothing read yet. Open the usage screen on muse.ai once and it shows up here."
+  },
+  "usageAge": {
+    "message": "Read $1"
+  },
+  "refreshUsage": {
+    "message": "Read again"
+  },
+  "chartLabel": {
+    "message": "Usage since the last reset, now at $1"
+  },
+  "chartUsage": {
+    "message": "your usage"
+  },
+  "chartPace": {
+    "message": "even pace"
+  },
+  "approvals": {
+    "message": "Auto-approve"
+  },
+  "approvingAll": {
+    "message": "Auto-approve is on: reading and everyday changes"
+  },
+  "approvingRead": {
+    "message": "Auto-approve is on: only reading"
+  },
+  "turnOffApprovals": {
+    "message": "Turn off auto-approve"
+  },
+  "approvalSettings": {
+    "message": "Auto-approve settings"
+  },
+  "approvedTodayOne": {
+    "message": "$1 approved today"
+  },
+  "approvedTodayMany": {
+    "message": "$1 approved today"
+  },
+  "approvedTodayShort": {
+    "message": "approved today"
+  },
+  "approvalsOff": {
+    "message": "Off. Every request waits for you."
+  },
+  "approvalsOn": {
+    "message": "On until you turn it off"
+  },
+  "approvalsUntil": {
+    "message": "On until $1"
+  },
+  "what": {
+    "message": "What to approve"
+  },
+  "mode_read": {
+    "message": "Only reading"
+  },
+  "mode_read_help": {
+    "message": "Searching, listing and reading. Anything that sends, creates or changes waits for you."
+  },
+  "mode_all": {
+    "message": "Reading and everyday changes"
+  },
+  "mode_all_help": {
+    "message": "Also sends messages, creates, edits and organizes. Best when you can follow along."
+  },
+  "promise": {
+    "message": "In both options, deleting, giving access, payments, passwords, account changes and requests it does not recognize are left for you. It decides by the text of the request, so it can miss something."
+  },
+  "limits": {
+    "message": "Limits"
+  },
+  "length": {
+    "message": "For how long"
+  },
+  "length_always": {
+    "message": "Until I turn it off"
+  },
+  "length_hour": {
+    "message": "1 hour"
+  },
+  "length_hours": {
+    "message": "4 hours"
+  },
+  "length_day": {
+    "message": "Until the end of today"
+  },
+  "never": {
+    "message": "Never approve if it mentions"
+  },
+  "neverHint": {
+    "message": "boss, production"
+  },
+  "neverHelp": {
+    "message": "Names or words, separated by commas. Works in both options."
+  },
+  "more": {
+    "message": "More"
+  },
+  "queue": {
+    "message": "Open pending requests"
+  },
+  "queueHelp": {
+    "message": "Opens, one at a time, the ones Muse keeps collapsed in the pending list."
+  },
+  "always": {
+    "message": "Choose “Always allow” for reading"
+  },
+  "alwaysHelp": {
+    "message": "Muse stops asking for that action, even without the extension. To undo it, use the settings in Muse."
+  },
+  "approvedSound": {
+    "message": "Sound on each approval"
+  },
+  "activity": {
+    "message": "Activity"
+  },
+  "activityEmpty": {
+    "message": "Nothing yet. What is approved or left for you shows up here, only on this computer."
+  },
+  "untitledCard": {
+    "message": "Request without a title"
+  },
+  "entryApproved": {
+    "message": "Approved"
+  },
+  "entryAlways": {
+    "message": "Approved with “Always allow”"
+  },
+  "approvedToast": {
+    "message": "Approved: $1"
+  },
+  "held_money": {
+    "message": "Left for you: it is about money (“$1”)"
+  },
+  "held_danger": {
+    "message": "Left for you: sensitive request (“$1”)"
+  },
+  "held_strange": {
+    "message": "Left for you: it has a word I do not know (“$1”)"
+  },
+  "held_unknown": {
+    "message": "Left for you: request not recognized"
+  },
+  "held_acts": {
+    "message": "Left for you: it is not only reading (“$1”)"
+  },
+  "held_word": {
+    "message": "Left for you: it has your word “$1”"
+  },
+  "pausedForSafety": {
+    "message": "Auto-approve was turned off: too many requests in one minute. See what Muse is doing."
+  },
+  "isOff": {
+    "message": "Muse PRO is off. The sidebar is just as Muse made it."
+  },
+  "pageNotOpen": {
+    "message": "Open muse.ai to start."
+  },
+  "pageNeedsReload": {
+    "message": "Reload the muse.ai tab to start."
+  },
+  "openMuse": {
+    "message": "Open Muse"
+  },
+  "foldersOne": {
+    "message": "folder"
+  },
+  "foldersMany": {
+    "message": "folders"
+  },
+  "filedOne": {
+    "message": "chat in them"
+  },
+  "filedMany": {
+    "message": "chats in them"
+  },
+  "newsTitle": {
+    "message": "Version 3: free and open source"
+  },
+  "newsText": {
+    "message": "The extension was rewritten and its code is public. Your folders and shortcuts are the same. Two things changed in auto-approve:"
+  },
+  "newsRead": {
+    "message": "“Only reading” now approves only what it recognizes as reading."
+  },
+  "newsAlways": {
+    "message": "“Always allow” starts off, because it gives Muse a permanent permission."
+  },
+  "allChanges": {
+    "message": "What changed"
+  },
+  "shortcuts": {
+    "message": "Shortcuts"
+  },
+  "shortcutsIntro": {
+    "message": "Type / and the name in the Muse message box, or press the keys."
+  },
+  "newShortcut": {
+    "message": "New shortcut"
+  },
+  "editShortcut": {
+    "message": "Edit shortcut"
+  },
+  "shortcutName": {
+    "message": "Name"
+  },
+  "shortcutNameHint": {
+    "message": "weekly-report"
+  },
+  "shortcutKeys": {
+    "message": "Keys (optional)"
+  },
+  "shortcutKeysHint": {
+    "message": "Press, like Alt+1"
+  },
+  "shortcutText": {
+    "message": "Text"
+  },
+  "shortcutTextHint": {
+    "message": "Summarize the week for {{client}}, focusing on {{topic}}."
+  },
+  "shortcutBlanks": {
+    "message": "Any {{word}} is asked before inserting. These are filled in for you: {{date}}, {{time}}, {{weekday}}, {{chat}}, {{folder}}. {{cursor}} marks where the caret stays."
+  },
+  "shortcutNeedsName": {
+    "message": "Give it a name."
+  },
+  "shortcutNeedsText": {
+    "message": "Write the text."
+  },
+  "shortcutNameTaken": {
+    "message": "$1 already exists."
+  },
+  "shortcutKeysTaken": {
+    "message": "$1 is already used by $2."
+  },
+  "shortcutDeleted": {
+    "message": "$1 deleted"
+  },
+  "editNamed": {
+    "message": "Edit $1"
+  },
+  "deleteNamed": {
+    "message": "Delete $1"
+  },
+  "sidebar": {
+    "message": "Sidebar"
+  },
+  "viewTimes": {
+    "message": "Time on every chat"
+  },
+  "viewTint": {
+    "message": "Color behind each folder"
+  },
+  "viewChannels": {
+    "message": "Channels at the end of the list"
+  },
+  "sounds": {
+    "message": "Sounds"
+  },
+  "soundDone": {
+    "message": "When an answer is ready"
+  },
+  "soundWaiting": {
+    "message": "When Muse needs a decision"
+  },
+  "soundWaitingHelp": {
+    "message": "A request is waiting for you to allow or deny."
+  },
+  "soundScope": {
+    "message": "Play"
+  },
+  "scope_away": {
+    "message": "When I am elsewhere"
+  },
+  "scope_always": {
+    "message": "Always"
+  },
+  "volume": {
+    "message": "Volume"
+  },
+  "backup": {
+    "message": "Backup"
+  },
+  "backupHelp": {
+    "message": "Folders, shortcuts and preferences in a file on your computer. Backups from version 2 also work."
+  },
+  "exportBackup": {
+    "message": "Export"
+  },
+  "importBackup": {
+    "message": "Import"
+  },
+  "undoImport": {
+    "message": "Undo import"
+  },
+  "importUndone": {
+    "message": "Import undone"
+  },
+  "backupSaved": {
+    "message": "Backup saved"
+  },
+  "backupInvalid": {
+    "message": "This file is not a Muse PRO backup."
+  },
+  "backupConfirm": {
+    "message": "The file has $1 folders and $2 shortcuts. Replace what you have now? Auto-approve stays as it is."
+  },
+  "backupApplied": {
+    "message": "Backup applied"
+  },
+  "share": {
+    "message": "Show folder names to CorpPane Chrome"
+  },
+  "shareHelp": {
+    "message": "Only matters if you also use that extension. The name is written on each chat row, inside the page."
+  },
+  "freeTitle": {
+    "message": "100% free and open source"
+  },
+  "freeText": {
+    "message": "MIT license. No account, no ads, no paid plan and no tracking. Your data stays in your browser."
+  },
+  "seeSource": {
+    "message": "See the code on GitHub"
+  },
+  "help": {
+    "message": "Help"
+  },
+  "reportProblem": {
+    "message": "Report a problem"
+  },
+  "privacy": {
+    "message": "Privacy"
+  },
+  "rate": {
+    "message": "Rate on the Chrome Web Store"
+  },
+  "copyDiagnostics": {
+    "message": "Copy diagnostics"
+  },
+  "diagnosticsHelp": {
+    "message": "Versions, language, errors, counts and yes or no answers about what was found on the page. No titles, messages or account data."
+  },
+  "diagnosticsCopied": {
+    "message": "Copied. Paste it in the report."
+  },
+  "corppaneText": {
+    "message": "Muse PRO is made by the CorpPane team. CorpPane is a self-hosted workspace for AI agents. Its source code is public and it is free for personal and internal use."
+  },
+  "legal": {
+    "message": "Independent project, not affiliated with, sponsored or endorsed by Meta. Muse is a trademark of its owner."
+  }
+}

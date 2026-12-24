@@ -1,0 +1,323 @@
+/*
+ * Muse PRO: colors and pieces used both inside muse.ai and in the popup.
+ * Every name starts with --mp- or mp- so nothing meets the page's own styles.
+ */
+
+:root {
+  --mp-surface: #ffffff;
+  --mp-raised: #ffffff;
+  --mp-sunken: #f4f3f1;
+  --mp-text: #1d1b18;
+  --mp-text-2: #5c5850;
+  --mp-text-3: #757067;
+  --mp-line: rgb(29 27 24 / 0.12);
+  --mp-line-strong: rgb(29 27 24 / 0.24);
+  --mp-hover: rgb(29 27 24 / 0.06);
+  --mp-pressed: rgb(29 27 24 / 0.1);
+  --mp-accent: #f59e0b;
+  --mp-accent-hover: #e08e04;
+  --mp-on-accent: #1f1503;
+  --mp-accent-text: #8a4b03;
+  --mp-accent-soft: #fdf1d9;
+  --mp-mark: #c46f05;
+  --mp-ok: #0b7a4b;
+  --mp-ok-soft: #dcf3e7;
+  --mp-danger: #b91c1c;
+  --mp-danger-soft: #fde8e6;
+  --mp-warn: #a8480a;
+  --mp-focus: #2563eb;
+  --mp-shadow: 0 1px 2px rgb(29 27 24 / 0.08), 0 12px 32px rgb(29 27 24 / 0.18);
+  --mp-font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+:root[data-mp-theme="dark"] {
+  --mp-surface: #1b1a18;
+  --mp-raised: #262421;
+  --mp-sunken: #131211;
+  --mp-text: #f3f1ed;
+  --mp-text-2: #bdb8ae;
+  --mp-text-3: #989289;
+  --mp-line: rgb(255 250 240 / 0.12);
+  --mp-line-strong: rgb(255 250 240 / 0.26);
+  --mp-hover: rgb(255 250 240 / 0.08);
+  --mp-pressed: rgb(255 250 240 / 0.14);
+  --mp-accent-hover: #fbb02e;
+  --mp-accent-text: #f8bd55;
+  --mp-accent-soft: #3a2a0e;
+  --mp-mark: #d98a06;
+  --mp-ok: #5bd39b;
+  --mp-ok-soft: #12321f;
+  --mp-danger: #fb8a80;
+  --mp-danger-soft: #42191a;
+  --mp-warn: #f7a765;
+  --mp-focus: #8fb4ff;
+  --mp-shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 16px 40px rgb(0 0 0 / 0.55);
+}
+
+/* ------------------------------------------------------------ usage */
+
+.mp-ring {
+  display: block;
+}
+
+.mp-ring circle {
+  fill: none;
+  stroke-width: 1.7;
+}
+
+.mp-ring .mp-ring-track {
+  stroke: currentColor;
+  opacity: 0.22;
+}
+
+.mp-ring .mp-ring-value {
+  stroke: var(--mp-mark);
+}
+
+.mp-ring[data-level="warning"] .mp-ring-value {
+  stroke: var(--mp-warn);
+}
+
+.mp-ring[data-level="critical"] .mp-ring-value {
+  stroke: var(--mp-danger);
+}
+
+.mp-usage {
+  display: block;
+  padding: 10px 12px 8px;
+  color: var(--mp-text);
+  font: 400 13px/1.45 var(--mp-font);
+}
+
+.mp-usage-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 24px;
+}
+
+.mp-usage h3 {
+  margin: 0;
+  font: 600 13px/1.4 var(--mp-font);
+}
+
+.mp-usage-plan {
+  padding: 1px 7px;
+  border-radius: 99px;
+  background: var(--mp-hover);
+  color: var(--mp-text-2);
+  font-size: 11.5px;
+}
+
+.mp-usage-top .mp-icon-button {
+  margin-inline-start: auto;
+}
+
+.mp-usage p {
+  margin: 0;
+}
+
+.mp-usage-value {
+  margin-top: 2px !important;
+  color: var(--mp-text-2);
+}
+
+.mp-usage-value strong {
+  color: var(--mp-text);
+  font-size: 22px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+
+.mp-meter {
+  position: relative;
+  height: 8px;
+  margin: 6px 0 8px;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--mp-mark) 20%, transparent);
+}
+
+.mp-meter-fill {
+  height: 100%;
+  min-width: 4px;
+  border-radius: inherit;
+  background: var(--mp-mark);
+}
+
+.mp-meter[data-level="warning"] {
+  background: color-mix(in srgb, var(--mp-warn) 20%, transparent);
+}
+
+.mp-meter[data-level="warning"] .mp-meter-fill {
+  background: var(--mp-warn);
+}
+
+.mp-meter[data-level="critical"] {
+  background: color-mix(in srgb, var(--mp-danger) 20%, transparent);
+}
+
+.mp-meter[data-level="critical"] .mp-meter-fill {
+  background: var(--mp-danger);
+}
+
+.mp-meter-pace {
+  position: absolute;
+  top: -3px;
+  bottom: -3px;
+  width: 2px;
+  margin-inline-start: -1px;
+  border-radius: 1px;
+  background: var(--mp-text);
+  box-shadow: 0 0 0 1.5px var(--mp-raised);
+}
+
+.mp-usage-note {
+  color: var(--mp-text-2);
+}
+
+.mp-usage-age {
+  margin-top: 4px !important;
+  color: var(--mp-text-3);
+  font-size: 11.5px;
+}
+
+/* ------------------------------------------------------------ chart */
+
+.mp-chart-box {
+  position: relative;
+  margin: 12px 0 4px;
+  border-radius: 8px;
+  outline-offset: 4px;
+}
+
+.mp-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.mp-chart-grid,
+.mp-chart-base {
+  stroke: var(--mp-line);
+  stroke-width: 1;
+}
+
+.mp-chart-base {
+  stroke: var(--mp-line-strong);
+}
+
+.mp-chart-text {
+  fill: var(--mp-text-3);
+  font: 400 10px/1 var(--mp-font);
+  font-variant-numeric: tabular-nums;
+}
+
+.mp-chart-pace {
+  stroke: var(--mp-text-3);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 4;
+}
+
+.mp-chart-line {
+  fill: none;
+  stroke: var(--mp-mark);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.mp-chart-area {
+  fill: var(--mp-mark);
+  opacity: 0.1;
+}
+
+.mp-chart-dot,
+.mp-chart-cross circle {
+  fill: var(--mp-mark);
+  stroke: var(--mp-raised);
+  stroke-width: 2;
+}
+
+.mp-chart-cross line {
+  stroke: var(--mp-text-3);
+  stroke-width: 1;
+}
+
+.mp-chart-tip {
+  position: absolute;
+  top: 0;
+  padding: 3px 8px;
+  border: 1px solid var(--mp-line);
+  border-radius: 7px;
+  background: var(--mp-raised);
+  color: var(--mp-text-2);
+  font-size: 11.5px;
+  white-space: nowrap;
+  pointer-events: none;
+  transform: translateX(8px);
+}
+
+.mp-chart-tip[data-end] {
+  transform: translateX(calc(-100% - 8px));
+}
+
+.mp-chart-tip strong {
+  color: var(--mp-text);
+}
+
+.mp-chart-box figcaption {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  color: var(--mp-text-2);
+  font-size: 11.5px;
+}
+
+.mp-key {
+  width: 14px;
+  height: 0;
+  border-top: 2px solid var(--mp-mark);
+}
+
+.mp-key-dashed {
+  margin-inline-start: 8px;
+  border-top: 2px dashed var(--mp-text-3);
+}
+
+/* ----------------------------------------------------- small buttons */
+
+.mp-icon-button {
+  all: unset;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  color: var(--mp-text-2);
+  cursor: pointer;
+}
+
+.mp-icon-button[hidden] {
+  display: none;
+}
+
+.mp-icon-button:hover {
+  background: var(--mp-hover);
+  color: var(--mp-text);
+}
+
+.mp-icon-button:active,
+.mp-icon-button[data-mp-open] {
+  background: var(--mp-pressed);
+  color: var(--mp-text);
+}
+
+.mp-icon-button:focus-visible {
+  outline: 2px solid var(--mp-focus);
+  outline-offset: -1px;
+}
